@@ -1,0 +1,10 @@
+*
+!requirements.txt
+!src/
+!src/*.py
+!tests/
+!tests/*.py
+!scripts/
+!scripts/init_airflow.py
+!sql/
+!sql/*.sql
